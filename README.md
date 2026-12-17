@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/Peeyush609/Daily-Code/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Peeyush609/Daily-Code/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Peeyush609/Daily-Code/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Peeyush609/Daily-Code/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Peeyush609/Daily-Code/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Peeyush609/Daily-Code/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Peeyush609/Daily-Code/tree/master/3904-smallest-stable-index-ii) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Peeyush609/Daily-Code/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Peeyush609/Daily-Code/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Peeyush609/Daily-Code/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Peeyush609/Daily-Code/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
