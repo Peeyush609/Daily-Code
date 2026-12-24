@@ -321,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Peeyush609/Daily-Code/tree/master/0007-reverse-integer) |
 | [0149-max-points-on-a-line](https://github.com/Peeyush609/Daily-Code/tree/master/0149-max-points-on-a-line) |
+| [0319-bulb-switcher](https://github.com/Peeyush609/Daily-Code/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Peeyush609/Daily-Code/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Peeyush609/Daily-Code/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Peeyush609/Daily-Code/tree/master/0836-rectangle-overlap) |
@@ -706,4 +707,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Peeyush609/Daily-Code/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Peeyush609/Daily-Code/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
